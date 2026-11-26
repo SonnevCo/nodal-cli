@@ -40,8 +40,7 @@
   "bugs": "https://contact.sonnev.com/contact?product=nodal&source=nodal-cli",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/some1-ops/nodal.git",
-    "directory": "packages/nodal-cli"
+    "url": "git+https://github.com/some1-ops/nodal-cli.git"
   },
   "keywords": [
     "sonnev",
