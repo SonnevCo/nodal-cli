@@ -1,0 +1,60 @@
+{
+  "name": "@sonnevhq/nodal",
+  "version": "0.2.0",
+  "description": "Official CLI, stdio-to-HTTP MCP bridge, Universal Skills Installer, and TypeScript SDK for Nodal (https://nodal.sonnev.com)",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "nodal": "dist/index.js",
+    "sonnev-nodal": "dist/index.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "typescript": "^5.7.3"
+  },
+  "author": "Sonnev",
+  "license": "Apache-2.0",
+  "homepage": "https://nodal.sonnev.com",
+  "bugs": "https://contact.sonnev.com/contact?product=nodal&source=nodal-cli",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/some1-ops/nodal.git",
+    "directory": "packages/nodal-cli"
+  },
+  "keywords": [
+    "sonnev",
+    "nodal",
+    "mcp",
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "cursor",
+    "windsurf",
+    "capabilities"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}
