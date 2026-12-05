@@ -10,6 +10,10 @@
   </p>
 
   <p>
+    <a href="https://www.opensourcealternatives.to"><img src="https://www.opensourcealternatives.to/badge-osa.svg" alt="As seen on Open Source Alternatives" /></a>
+  </p>
+
+  <p>
     <a href="#quick-start">Quick Start</a> •
     <a href="#cli-reference">CLI Reference</a> •
     <a href="#universal-skills-installer">Skills Installer</a> •
