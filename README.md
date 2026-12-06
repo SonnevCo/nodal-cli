@@ -10,7 +10,7 @@
   </p>
 
   <p>
-    <a href="https://www.opensourcealternatives.to"><img src="https://www.opensourcealternatives.to/badge-osa.svg" alt="As seen on Open Source Alternatives" /></a>
+    <a href="https://rapidlaunches.com/launch/nodal" rel="nofollow" target="_blank"><img src="https://rapidlaunches.com/badge/nodal.svg?kind=verified&amp;shape=outline&amp;mode=light&amp;size=s&amp;v=2" alt="Verified on Rapid Launches" width="188" height="40" loading="lazy" decoding="async" /></a>
   </p>
 
   <p>
