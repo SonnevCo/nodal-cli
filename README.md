@@ -181,6 +181,36 @@ Credentials saved via `nodal login` are stored in `~/.nodal/credentials.json` wi
 
 ---
 
+## Try It Right Now
+
+Once you run `npx @sonnevhq/nodal init` (or connect `https://nodal.sonnev.com/api/mcp` in Claude, Cursor, Windsurf, or LobeHub), paste any of these into your assistant:
+
+- **Product & Strategy**: *"Turn these 6 customer interview notes into a one-page PRD, a RICE-scored roadmap, and a stakeholder update."* (Routes to `pm-user-interview-synthesis`, `pm-prd-template`, `pm-stakeholder-update`)
+- **Engineering & TDD**: *"Follow red-green-refactor TDD to implement this feature and run a council PR review before shipping."* (Routes to `mattpocock-tdd`, `tstack-council`, `tstack-ship`)
+- **Token Compression**: *"Review this diff in caveman mode—cut filler, keep full technical accuracy."* (Routes to `caveman-caveman-review`, `caveman-caveman-compress`)
+- **Reverse Engineering**: *"Analyze this legacy API/binary and produce a clean-room OpenAPI spec."* (Routes to `rea-reverse-engineer-anything`, `rea-api-contract-sync`)
+
+---
+
+## Pick Your Path
+
+| Who you are | How to start | What you get |
+| :--- | :--- | :--- |
+| **Software Engineers** | `npx @sonnevhq/nodal init` | 1-line MCP setup + skills from Anthropic, Vercel, Google, Matt Pocock, TStack, Caveman, and LobeHub |
+| **Product & Ops Teams** | `npx @sonnevhq/nodal add pm-prd-template` | 1,436+ PM Skills for PRDs, roadmaps, postmortems, lease/contract decoders, and regional packs |
+| **Security & Platform** | `npx @sonnevhq/nodal resolve "<task>"` | REA reverse-engineering skills, human-in-the-loop approval gates, and deterministic execution plans |
+| **Non-Technical Users** | [nodal.sonnev.com/agents](https://nodal.sonnev.com/agents) | 1-click connectors for Claude, ChatGPT, Web Console, and Telegram (`@nodalbysonnev_bot`) |
+
+---
+
+## Trust, Security & Privacy
+
+- **Pinned Provenance**: Every skill is indexed with its exact Git commit SHA, SHA-256 content digest, and per-skill license (`Apache-2.0`, `MIT`, etc.).
+- **Human-in-the-Loop Approvals**: Sensitive actions (deployments, external writes, destructive operations) pause for explicit human approval (`nodal approve`)—agents cannot self-approve.
+- **Local-First & Zero Bloat**: Installed `SKILL.md` files are inert markdown on disk. Local credentials are stored in `~/.nodal/credentials.json` with `0600` permissions.
+
+---
+
 ## Open-Core Architecture
 
 This repository contains the **Apache-2.0 open-source client layer** (`@sonnevhq/nodal`):
