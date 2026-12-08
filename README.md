@@ -7,6 +7,7 @@
     <a href="https://www.npmjs.com/package/@sonnevhq/nodal"><img src="https://img.shields.io/npm/v/@sonnevhq/nodal?color=0A0B0D&label=npm" alt="npm version" /></a>
     <a href="./LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue.svg" alt="License: Apache-2.0" /></a>
     <a href="https://nodal.sonnev.com/agents"><img src="https://img.shields.io/badge/MCP-Streamable%20HTTP%20%2B%20Stdio-brightgreen" alt="MCP Support" /></a>
+    <a href="https://lobehub.com/mcp/sonnevco-nodal-cli"><img src="https://lobehub.com/badge/mcp/sonnevco-nodal-cli" alt="MCP Badge" /></a>
   </p>
 
   <p>
@@ -29,7 +30,7 @@
 
 AI developers and teams shouldn't have to wire dozens of fragmented MCP servers, proprietary skill CLIs, and brittle API wrappers.
 
-**Connect once to Nodal.** `@sonnevhq/nodal` connects your coding agent, IDE, or application to **1,470+ verified Agent Skills, MCP servers, and CLI tools** pinned by Git commit SHA, SHA-256 content digest, and per-skill license verification—plus **456+ curated AI tools** on [nodal.sonnev.com](https://nodal.sonnev.com).
+**Connect once to Nodal.** `@sonnevhq/nodal` connects your coding agent, IDE, or application to **1,600+ verified Agent Skills, MCP servers, and CLI tools** pinned by Git commit SHA, SHA-256 content digest, and per-skill license verification—plus **460+ curated AI tools** on [nodal.sonnev.com](https://nodal.sonnev.com).
 
 - **1-Line IDE Auto-Configuration**: Automatically detects **Claude Desktop**, **Claude Code**, **Cursor**, **Windsurf**, and **VS Code** and writes the Nodal MCP configuration.
 - **Universal Skills Installer**: Fetches verified `SKILL.md` manifests directly from `https://nodal.sonnev.com/.well-known/agent-skills/` and installs them into `.claude/skills/`, `.cursor/skills/`, `.windsurf/skills/`, `.clinerules/`, `.github/skills/`, `~/.gemini/antigravity/skills/`, or `.agents/skills/`.
