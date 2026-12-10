@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Nodal CLI — One Connection for Every AI Capability, Skill and MCP">
+  <defs>
+    <linearGradient id="nbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050608"/>
+      <stop offset="55%" stop-color="#0D1014"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+    <radialGradient id="nglow1" cx="85%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#F9EAD6" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#F9EAD6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nglow2" cx="15%" cy="88%" r="45%">
+      <stop offset="0%" stop-color="#7FC8A0" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#7FC8A0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nrim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F9EAD6" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#7FC8A0" stop-opacity="0.22"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="340" rx="26" fill="url(#nbg)"/>
+  <rect width="1200" height="340" rx="26" fill="url(#nglow1)"/>
+  <rect width="1200" height="340" rx="26" fill="url(#nglow2)"/>
+  <rect x="1" y="1" width="1198" height="338" rx="25" fill="none" stroke="url(#nrim)" stroke-width="1.5"/>
+
+  <rect x="56" y="46" width="318" height="28" rx="14" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.12)"/>
+  <circle cx="74" cy="60" r="4" fill="#7FC8A0"/>
+  <text x="88" y="64" fill="#F9EAD6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" letter-spacing="1.4">@SONNEVHQ/NODAL · CLI + MCP + SDK</text>
+
+  <text x="56" y="138" fill="#F5F1EA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="54" font-weight="600" letter-spacing="-2.0">One connection for every</text>
+  <text x="56" y="196" fill="#F9EAD6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="54" font-weight="600" letter-spacing="-2.0">AI skill, tool &amp; MCP.</text>
+
+  <g transform="translate(56, 244)" font-family="ui-monospace, Menlo, monospace" font-size="12.5">
+    <rect width="198" height="38" rx="19" fill="rgba(127,200,160,0.12)" stroke="rgba(127,200,160,0.35)"/>
+    <text x="99" y="23.5" text-anchor="middle" fill="#7FC8A0">1,663+ CAPABILITIES</text>
+
+    <rect x="210" width="190" height="38" rx="19" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.12)"/>
+    <text x="305" y="23.5" text-anchor="middle" fill="#F5F1EA">SHA-256 PINNED</text>
+
+    <rect x="412" width="194" height="38" rx="19" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.12)"/>
+    <text x="509" y="23.5" text-anchor="middle" fill="#F9EAD6">HTTP + STDIO MCP</text>
+
+    <rect x="618" width="144" height="38" rx="19" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.12)"/>
+    <text x="690" y="23.5" text-anchor="middle" fill="#B39C89">APACHE-2.0</text>
+  </g>
+
+  <g transform="translate(848, 52)">
+    <rect width="296" height="236" rx="20" fill="rgba(18,20,24,0.84)" stroke="rgba(255,255,255,0.14)"/>
+    <text x="20" y="30" fill="#A3A6AE" font-family="ui-monospace, Menlo, monospace" font-size="10.5" letter-spacing="1.2">UNIVERSAL INSTALLER</text>
+    <line x1="20" y1="44" x2="276" y2="44" stroke="rgba(255,255,255,0.08)"/>
+
+    <text x="20" y="72" fill="#F9EAD6" font-family="ui-monospace, Menlo, monospace" font-size="11.5">$ npx @sonnevhq/nodal init</text>
+    <text x="20" y="96" fill="#7FC8A0" font-family="ui-monospace, Menlo, monospace" font-size="11">✓ Claude Code &amp; Desktop</text>
+    <text x="20" y="116" fill="#7FC8A0" font-family="ui-monospace, Menlo, monospace" font-size="11">✓ Cursor · Windsurf · VS Code</text>
+    <text x="20" y="136" fill="#7FC8A0" font-family="ui-monospace, Menlo, monospace" font-size="11">✓ Codex · Gemini · Antigravity</text>
+
+    <line x1="20" y1="154" x2="276" y2="154" stroke="rgba(255,255,255,0.08)"/>
+    <text x="20" y="180" fill="#F9EAD6" font-family="ui-monospace, Menlo, monospace" font-size="11.5">$ nodal add zrea-mcp</text>
+    <text x="20" y="202" fill="#A3A6AE" font-family="ui-monospace, Menlo, monospace" font-size="10.5">sha256 verified · MIT license</text>
+    <text x="20" y="220" fill="#7FC8A0" font-family="ui-monospace, Menlo, monospace" font-size="10.5">installed -&gt; .agents/skills/</text>
+  </g>
+</svg>

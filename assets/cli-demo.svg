@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-label="Animated Nodal CLI terminal showing init, add skill, and resolve task">
+  <style>
+    .slide { opacity: 0; animation: show 12s infinite; }
+    .s1 { animation-delay: 0s; }
+    .s2 { animation-delay: 4s; }
+    .s3 { animation-delay: 8s; }
+    @keyframes show {
+      0%, 3% { opacity: 0; }
+      6%, 30% { opacity: 1; }
+      33%, 100% { opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .slide { animation: none; opacity: 0; }
+      .s1 { opacity: 1; }
+    }
+  </style>
+
+  <rect width="960" height="300" rx="18" fill="#090A0D" stroke="rgba(255,255,255,0.12)"/>
+  <rect width="960" height="36" rx="18" fill="#14161A"/>
+  <rect y="18" width="960" height="18" fill="#14161A"/>
+  <line x1="0" y1="36" x2="960" y2="36" stroke="rgba(255,255,255,0.08)"/>
+  <circle cx="22" cy="18" r="4.5" fill="#5F636E"/>
+  <circle cx="38" cy="18" r="4.5" fill="#5F636E"/>
+  <circle cx="54" cy="18" r="4.5" fill="#5F636E"/>
+  <text x="80" y="22" fill="#A3A6AE" font-family="ui-monospace, Menlo, monospace" font-size="11.5">@sonnevhq/nodal · universal capability router &amp; skills installer</text>
+
+  <!-- Frame 1: nodal init -->
+  <g class="slide s1" font-family="ui-monospace, Menlo, monospace" font-size="13">
+    <text x="28" y="72" fill="#F9EAD6">$ npx @sonnevhq/nodal init</text>
+    <text x="28" y="104" fill="#A3A6AE">Detecting installed coding agents &amp; MCP hosts...</text>
+    <text x="28" y="132" fill="#7FC8A0">✓ Claude Code    ~/.claude.json       (Streamable HTTP MCP)</text>
+    <text x="28" y="158" fill="#7FC8A0">✓ Cursor         ~/.cursor/mcp.json   (https://nodal.sonnev.com/api/mcp)</text>
+    <text x="28" y="184" fill="#7FC8A0">✓ Windsurf &amp; VS Code configured · nodal.config.json written</text>
+    <text x="28" y="218" fill="#F5F1EA">Connected to 1,663+ verified Agent Skills, MCP servers, and CLI tools.</text>
+  </g>
+
+  <!-- Frame 2: nodal add -->
+  <g class="slide s2" font-family="ui-monospace, Menlo, monospace" font-size="13">
+    <text x="28" y="72" fill="#F9EAD6">$ npx @sonnevhq/nodal add zrea-reverse-engineer -a claude-code</text>
+    <text x="28" y="104" fill="#A3A6AE">Fetching /.well-known/agent-skills/zrea-reverse-engineer/SKILL.md...</text>
+    <text x="28" y="132" fill="#7FC8A0">✓ Commit SHA pinned · SHA-256 digest verified · License: MIT</text>
+    <text x="28" y="158" fill="#F5F1EA">Installed -&gt; .claude/skills/zrea-reverse-engineer/SKILL.md (4,179 B)</text>
+    <text x="28" y="190" fill="#B39C89">Tip: Run `nodal inspect zrea-mcp` to view full provenance &amp; scopes.</text>
+  </g>
+
+  <!-- Frame 3: nodal resolve -->
+  <g class="slide s3" font-family="ui-monospace, Menlo, monospace" font-size="13">
+    <text x="28" y="72" fill="#F9EAD6">$ npx @sonnevhq/nodal resolve "reverse-engineer an Electron app cleanly"</text>
+    <text x="28" y="104" fill="#7FC8A0">Plan generated (3 verified capabilities · 0 unverified sources):</text>
+    <text x="28" y="132" fill="#F5F1EA">  1. zrea-mcp              (5-tool MCP · 2,154 B · MIT)</text>
+    <text x="28" y="158" fill="#F5F1EA">  2. zrea-reverse-engineer (Universal SKILL.md · 4.2 KB · MIT)</text>
+    <text x="28" y="184" fill="#F5F1EA">  3. zrea-clean-room       (OpenAPI 3.1 + Zod + differential parity)</text>
+    <text x="28" y="216" fill="#A3A6AE">Sensitive external writes pause automatically for human `nodal approve`.</text>
+  </g>
+
+  <text x="28" y="280" fill="#5F636E" font-family="ui-monospace, Menlo, monospace" font-size="11">nodal.sonnev.com · github.com/SonnevCo/nodal-cli · @sonnevhq/nodal</text>
+</svg>
