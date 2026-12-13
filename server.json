@@ -8,7 +8,7 @@
     "source": "github"
   },
   "websiteUrl": "https://nodal.sonnev.com",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "remotes": [
     {
       "type": "streamable-http",
@@ -19,7 +19,7 @@
     {
       "registryType": "npm",
       "identifier": "@sonnevhq/nodal",
-      "version": "0.2.2",
+      "version": "0.2.3",
       "runtimeHint": "npx",
       "packageArguments": [
         {
